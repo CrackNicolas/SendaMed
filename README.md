@@ -82,3 +82,7 @@ Este sistema fue diseñado como una aplicación de escritorio local de uso indiv
 - **Seguridad:** las credenciales se almacenan en texto plano en los archivos `.dat` locales y el módulo de Administración no requiere autenticación.
 - **Concurrencia:** no implementa bloqueo de archivos ni soporte multiusuario simultáneo.
 - **Reglas de negocio:** la agenda de turnos no incluye un calendario de feriados.
+
+## Licencia
+
+Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
