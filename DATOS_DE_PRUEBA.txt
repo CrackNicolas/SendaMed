@@ -1,0 +1,18 @@
+Copie los archivos .dat junto a Hospital_modular.exe.
+ATENCION: reemplazan los .dat que ya tenga. Guarde una copia antes.
+
+CONSULTORIO
+  Nombre            Password  Matricula  Especialidad
+  Juan Perez        Xk7pm2    1234       Cardiologia
+  Maria Gonzalez    Mz4kp9    2345       Pediatria
+  Carlos Diaz       Hd8wr3    3456       Clinica Medica
+  Turnos cargados: 28, 29 y 30/12/2026
+
+RECEPCION
+  Usuario   Password  Nombre y apellido
+  anaMR9    Xk7pm2    Ana Lopez
+  luisPG7   Mz4kp9    Luis Romero
+
+PARA PROBAR
+  Evolucion de un paciente: DNI 30111222, 32444555 o 50222333
+  Listado por obra social: Cardiologia + osde
